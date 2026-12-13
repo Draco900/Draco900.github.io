@@ -8,6 +8,8 @@
     <meta name="keywords" content="reseña, opinión, plato, restaurante, El Sabor Andaluz, formulario">
     <title>Reseña</title>
     <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="../css/restaurante.css">
 </head>
 <body>
     <header>
@@ -16,22 +18,22 @@
     <nav>
         <a href="index.html">Volver al menú</a>
     </nav>
-    <main>
+    <main class="contenido contenido-estrecho">
         <form>
             <fieldset>
                 <legend>Su opinión</legend>
-                Plato:<br>
-                <select name="plato">
+                <label for="plato">Plato</label>
+                <select id="plato" name="plato">
                     <option>Tortilla de Patatas</option>
                     <option>Tortilla Francesa con Queso</option>
                     <option>Ensalada Caprese Rápida</option>
-                </select><br>
-                Su nombre:<br>
-                <input type="text" name="nombre" size="30"><br>
-                Su reseña del plato:<br>
-                <textarea name="resena" rows="8" cols="60"></textarea>
+                </select>
+                <label for="nombre">Su nombre</label>
+                <input type="text" id="nombre" name="nombre" size="30">
+                <label for="resena">Su reseña del plato</label>
+                <textarea id="resena" name="resena" rows="8" cols="60"></textarea>
             </fieldset>
-            <br>
+
             <input type="submit" value="ENVIAR RESEÑA">
         </form>
     </main>
