@@ -1,0 +1,41 @@
+/* Reseteo de márgenes y rellenos */
+form, fieldset {
+    margin: 0;
+    padding: 0;
+}
+
+/* Formularios centrados, con las preguntas a la izquierda */
+form {
+    max-width: 52rem;
+    margin: 1rem auto;
+    text-align: left;
+}
+
+/* Borde y espacio de cada grupo de preguntas */
+fieldset {
+    min-width: 0;
+    border: 1px solid #aebccd;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Títulos de los grupos de preguntas */
+legend {
+    color: #233d65;
+    font-weight: bold;
+    padding: 0 0.4em;
+}
+
+/* Ajuste y espacio de los campos */
+input, select, textarea {
+    max-width: 100%;
+    font: inherit;
+    padding: 0.2em 0.4em;
+    margin: 0.15rem 0;
+}
+
+/* Espacio entre los dos ejercicios */
+hr {
+    max-width: 52rem;
+    margin: 1.5rem auto;
+}

@@ -1,0 +1,197 @@
+/* Reseteo de estilos: quitamos márgenes y rellenos por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo y letra de las páginas del restaurante */
+body {
+    background-color: #f7f1e7;
+    color: rgb(46, 37, 29);
+    font-family: "Lato", Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* Cabecera y pie en verde, con el texto centrado */
+header, footer {
+    background-color: #254136;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Título de la portada del restaurante */
+#titulo-restaurante {
+    letter-spacing: 0.03em;
+}
+
+/* Menú de navegación */
+nav {
+    background-color: #e8dfd1;
+    text-align: center;
+    padding: 0.65rem;
+}
+
+/* Enlaces de los menús sin subrayado */
+nav a, .lista-menu a {
+    color: #254136;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Espacio entre los enlaces de navegación */
+nav a {
+    display: inline-block;
+    margin: 0.2em 0.5em;
+}
+
+/* Color de los enlaces del menú al pasar el ratón */
+nav a:hover, .lista-menu a:hover {
+    color: #803e26;
+}
+
+/* Tamaño y posición del icono de horario */
+.material-icons {
+    font-size: 1.15em;
+    vertical-align: middle;
+}
+
+/* Caja principal centrada con borde, margen y relleno */
+.contenido {
+    width: 94%;
+    max-width: 70rem;
+    margin: 1rem auto;
+    border: 1px solid #d3c4b1;
+    padding: 1rem;
+    background-color: #fffdf8;
+}
+
+/* Caja más estrecha para las recetas y los formularios */
+.contenido-estrecho {
+    max-width: 48rem;
+}
+
+/* Color y margen de los subtítulos */
+h2 {
+    color: #254136;
+    margin: 0.8em 0 0.3em;
+}
+
+/* Espacio de los párrafos después de listas y formularios */
+p {
+    margin-top: 0.75em;
+}
+
+/* Color de los enlaces dentro del contenido */
+main a {
+    color: #803e26;
+}
+
+/* Margen de las listas para que se vean sus marcadores */
+ul, ol {
+    margin: 0.5em 0 1em 1.5em;
+}
+
+/* Cuadrados en las listas no ordenadas */
+ul {
+    list-style-type: square;
+}
+
+/* Imágenes centradas y ajustadas al ancho de la página */
+main img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+}
+
+/* Desplazamiento horizontal del horario en pantallas estrechas */
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+/* Tabla del horario */
+.horario-restaurante {
+    width: 100%;
+    min-width: 46rem;
+    border-collapse: collapse;
+}
+
+/* Título de la tabla */
+.horario-restaurante caption {
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 0.5em;
+}
+
+/* Bordes y texto centrado de la tabla */
+.horario-restaurante th, .horario-restaurante td {
+    border: 1px solid #d3c4b1;
+    padding: 0.5em;
+    text-align: center;
+}
+
+/* Cabeceras de la tabla en verde */
+.horario-restaurante thead {
+    color: white;
+    background-color: #254136;
+}
+
+/* Filas impares en crema */
+.horario-restaurante tbody tr:nth-child(odd) {
+    background-color: #fffaf0;
+}
+
+/* Filas pares en verde claro */
+.horario-restaurante tbody tr:nth-child(even) {
+    background-color: rgb(235, 241, 233);
+}
+
+/* Fondo de la fila al pasar el ratón */
+.horario-restaurante tbody tr:hover {
+    background-color: oklch(0.9 0.075 86);
+}
+
+/* Fondo de la nota de festivos */
+.horario-restaurante tfoot {
+    background-color: #e8dfd1;
+}
+
+/* Borde y relleno del grupo de campos */
+fieldset {
+    min-width: 0;
+    border: 1px solid #d3c4b1;
+    padding: 1rem;
+}
+
+/* Títulos de los grupos de campos */
+legend {
+    font-weight: bold;
+    color: #254136;
+    padding: 0 0.4em;
+}
+
+/* Etiqueta de cada campo en su propia línea */
+label {
+    display: block;
+    font-weight: bold;
+}
+
+/* Tamaño, borde y separación de los campos */
+input, select, textarea {
+    width: 100%;
+    font: inherit;
+    border: 1px solid #d3c4b1;
+    padding: 0.4em;
+    margin-bottom: 0.75rem;
+}
+
+/* Botón de envío en verde */
+input[type="submit"] {
+    width: auto;
+    background-color: #254136;
+    color: white;
+    margin: 0.75rem 0 0;
+    cursor: pointer;
+}
