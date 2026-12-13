@@ -1,10 +1,8 @@
-/* Reseteo inicial para la tabla y sus celdas. */
-table,
-th,
-td {
-    box-sizing: border-box;
+/* Reseteo de estilos: quitamos márgenes y rellenos por defecto */
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 /* Permite consultar la tabla en pantallas estrechas. */
