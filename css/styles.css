@@ -1,28 +1,33 @@
 /* Reseteo de estilos: quitamos márgenes y rellenos por defecto */
-* {
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
 /* Fondo de la página*/
 body {
+    font-family: "Lato", Arial, sans-serif;
+    line-height: 1.5;
     color: rgb(30, 40, 55);
     background-color: rgb(238, 242, 247);
 }
 
 /* Clase barra: formato para header y footer */
 .barra {
-    color: white;
+    color: #ffffff;
     background-color: rgb(55, 93, 150);
     text-align: center;
-    padding: 15px;
+    padding: 1rem;
 }
 
 /* Id nombre: nombre del alumno con gradiente en azul */
 #nombre {
-    color: white;
+    color: #ffffff;
     background-image: linear-gradient(to right, oklch(0.3 0.1 258), oklch(0.6 0.12 258));
-    padding: 5px;
+    padding: 0.3em;
 }
 
 /* Menú de navegación en azul oscuro */
@@ -30,27 +35,31 @@ nav {
     color: aliceblue;
     background-color: oklch(0.38 0.09 258);
     text-align: center;
-    padding: 10px;
+    padding: 0.65rem;
 }
 
 /* Enlaces del menú */
-a {
+nav a {
     color: aliceblue;
     text-decoration: none;
-    margin: 10px;
+    display: inline-block;
+    margin-inline: 0.5em;
 }
 
 /* Pseudoclase hover: el enlace se pone blanco al pasar el ratón */
-a:hover {
-    color: white;
-    cursor: cell;
+nav a:hover,
+nav a:focus-visible {
+    color: #ffffff;
+    background-color: #375d96;
 }
 
 /* Contenido principal */
 main {
-    background-color: white;
+    background-color: #ffffff;
     text-align: center;
-    padding: 20px;
+    max-width: 75rem;
+    padding: 1.25rem;
+    margin: 1.25rem auto;
 }
 
 /* Títulos h2 en azul */
