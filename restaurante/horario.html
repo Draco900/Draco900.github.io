@@ -8,6 +8,8 @@
     <meta name="keywords" content="horario, restaurante, El Sabor Andaluz, mañana, tarde, descanso del personal">
     <title>Horario del restaurante</title>
     <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="../css/restaurante.css">
 </head>
 <body>
     <header>
@@ -16,49 +18,51 @@
     <nav>
         <a href="index.html">Volver al menú</a>
     </nav>
-    <main>
-        <table border ="1">
-            <caption>Horario Restaurante El Sabor Andaluz</caption>
-            <thead>
-                <tr>
-                    <th>Turno</th>
-                    <th>Lunes</th>
-                    <th>Martes</th>
-                    <th>Miércoles</th>
-                    <th>Jueves</th>
-                    <th>Viernes</th>
-                    <th>Sábado</th>
-                    <th>Domingo</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <th>Mañana</th>
-                    <td rowspan="2">Cerrado<br>(descanso del personal)</td>
-                    <td>12:30 - 16:00</td>
-                    <td>12:30 - 16:00</td>
-                    <td>12:30 - 16:00</td>
-                    <td>12:30 - 16:00</td>
-                    <td>12:30 - 16:30</td>
-                    <td>12:30 - 16:30</td>
-                </tr>
-                <tr>
-                    <th>Tarde</th>
-                    <td>20:00 - 23:30</td>
-                    <td>20:00 - 23:30</td>
-                    <td>20:00 - 23:30</td>
-                    <td>20:00 - 00:00</td>
-                    <td>20:00 - 00:00</td>
-                    <td>20:00 - 23:00</td>
-                </tr>
-            </tbody>
-            <tfoot>
-                <tr>
-                    <th>Festivos</th>
-                    <td colspan="7">No hay servicio</td>
-                </tr>
-            </tfoot>
-        </table>
+    <main class="contenido">
+        <div class="tabla-contenedor" tabindex="0" role="region" aria-label="Horario de apertura">
+            <table class="horario-restaurante">
+                <caption>Horario Restaurante El Sabor Andaluz</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Turno</th>
+                        <th scope="col">Lunes</th>
+                        <th scope="col">Martes</th>
+                        <th scope="col">Miércoles</th>
+                        <th scope="col">Jueves</th>
+                        <th scope="col">Viernes</th>
+                        <th scope="col">Sábado</th>
+                        <th scope="col">Domingo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Mañana</th>
+                        <td rowspan="2">Cerrado<br>(descanso del personal)</td>
+                        <td>12:30 - 16:00</td>
+                        <td>12:30 - 16:00</td>
+                        <td>12:30 - 16:00</td>
+                        <td>12:30 - 16:00</td>
+                        <td>12:30 - 16:30</td>
+                        <td>12:30 - 16:30</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tarde</th>
+                        <td>20:00 - 23:30</td>
+                        <td>20:00 - 23:30</td>
+                        <td>20:00 - 23:30</td>
+                        <td>20:00 - 00:00</td>
+                        <td>20:00 - 00:00</td>
+                        <td>20:00 - 23:00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Festivos</th>
+                        <td colspan="7">No hay servicio</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
     </main>
     <footer>© 2026</footer>
 </body>
