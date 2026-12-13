@@ -8,6 +8,8 @@
     <meta name="keywords" content="contacto, mensaje, restaurante, El Sabor Andaluz, formulario">
     <title>Contacto</title>
     <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="../css/restaurante.css">
 </head>
 <body>
     <header>
@@ -16,18 +18,23 @@
     <nav>
         <a href="index.html">Volver al menú</a>
     </nav>
-    <main>
+    <main class="contenido contenido-estrecho">
         <form>
             <fieldset>
                 <legend>Contacto</legend>
-                <input type="text" name="nombre" placeholder="Su nombre">
-                <input type="email" name="email" placeholder="Su correo electrónico">
-                <input type="text" name="telefono" placeholder="Su teléfono"><br><br>
-                <input type="text" name="asunto" placeholder="Asunto" size="70"><br><br>
-                <textarea name="mensaje" rows="10" cols="60" maxlength="500" placeholder="Su mensaje"></textarea><br>
-                Máximo 500 caracteres
+                <label for="nombre">Su nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Su nombre">
+                <label for="email">Su correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="Su correo electrónico">
+                <label for="telefono">Su teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Su teléfono">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto" placeholder="Asunto" size="70">
+                <label for="mensaje">Su mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="10" cols="60" maxlength="500" aria-describedby="limite-mensaje" placeholder="Su mensaje"></textarea>
+                <small id="limite-mensaje">Máximo 500 caracteres</small>
             </fieldset>
-            <br>
+
             <input type="submit" value="ENVIAR">
         </form>
     </main>
