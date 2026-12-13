@@ -1,13 +1,34 @@
+/* Reseteo inicial para la tabla y sus celdas. */
+table,
+th,
+td {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Permite consultar la tabla en pantallas estrechas. */
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+/* Separa y destaca el título de la tabla. */
+caption {
+    padding-bottom: 0.75em;
+    font-weight: 700;
+}
+
 /* Tabla del horario */
 table {
     width: 100%;
+    min-width: 39rem;
     border-collapse: collapse;
 }
 
 /* Bordes y texto centrado de la tabla */
 th, td {
     border: 1px solid;
-    padding: 10px;
+    padding: 0.625em;
     text-align: center;
 }
 
@@ -60,3 +81,4 @@ th {
 .descanso {
     background-color: rgb(210, 220, 232);
 }
+
