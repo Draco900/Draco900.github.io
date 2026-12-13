@@ -1,7 +1,8 @@
-/* Reseteo de márgenes y rellenos */
-form, fieldset {
+/* Reseteo de estilos: quitamos márgenes y rellenos por defecto */
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 /* Formularios centrados, con las preguntas a la izquierda */
