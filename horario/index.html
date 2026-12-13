@@ -8,6 +8,7 @@
     <meta name="author" content="Juan Manuel Sandoval Pito">
     <meta name="description" content="Horario semanal del curso de 1º DAM">
     <meta name="keywords" content="horario, 1º DAM, curso, clases, tabla">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap">
     <title>Horario del curso</title>
     <link rel="icon" type="image/x-icon" href="../restaurante/img/favicon.ico">
 </head>
@@ -19,69 +20,71 @@
         <a href="../index.html">Volver a la página principal</a>
     </nav>
     <main>
-        <table>
-            <caption>Horario 1ºDAM</caption>
-            <thead>
-                <tr>
-                    <th>Horario</th>
-                    <th>Lunes</th>
-                    <th>Martes</th>
-                    <th>Miércoles</th>
-                    <th>Jueves</th>
-                    <th>Viernes</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <th>8:15-9:15</th>
-                    <td class="prog">Programación</td>
-                    <td class="si">Sistemas Informáticos</td>
-                    <td class="ed">Entornos de Desarrollo</td>
-                    <td class="si" rowspan="2">Sistemas Informáticos</td>
-                    <td class="ed" rowspan="2">Entornos de Desarrollo</td>
-                </tr>
-                <tr>
-                    <th>9:15-10:15</th>
-                    <td class="bd" rowspan="2">Base de Datos</td>
-                    <td class="prog" rowspan="2">Programación</td>
-                    <td class="prog" rowspan="2">Programación</td>
-                </tr>
-                <tr>
-                    <th>10:15-11:15</th>
-                    <td class="prog">Programación</td>
-                    <td class="dig">Digitalización</td>
-                </tr>
-                <tr>
-                    <th>11:15-11:45</th>
-                    <td class="descanso" colspan="5">DESCANSO</td>
-                </tr>
-                <tr>
-                    <th>11:45-12:45</th>
-                    <td class="lm">Lenguajes de Marcas</td>
-                    <td class="ipei">IPEI</td>
-                    <td class="sost">Sostenibilidad</td>
-                    <td class="bd" rowspan="2">Base de Datos</td>
-                    <td class="ipei">IPEI</td>
-                </tr>
-                <tr>
-                    <th>12:45-13:45</th>
-                    <td class="si" rowspan="2">Sistemas Informáticos</td>
-                    <td class="bd" rowspan="2">Base de Datos</td>
-                    <td class="lm" rowspan="2">Lenguajes de Marcas</td>
-                    <td class="prog" rowspan="2">Programación</td>
-                </tr>
-                <tr>
-                    <th>13:45-14:40</th>
-                    <td class="ipei">IPEI</td>
-                </tr>
-            </tbody>
-            <tfoot>
-                <tr>
-                    <th>14:40</th>
-                    <td class="descanso" colspan="5">SALIDA</td>
-                </tr>
-            </tfoot>
-        </table>
+        <div class="tabla-contenedor" tabindex="0" role="region" aria-label="Horario de clase">
+            <table>
+                <caption>Horario 1ºDAM</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Horario</th>
+                        <th scope="col">Lunes</th>
+                        <th scope="col">Martes</th>
+                        <th scope="col">Miércoles</th>
+                        <th scope="col">Jueves</th>
+                        <th scope="col">Viernes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">8:15-9:15</th>
+                        <td class="prog">Programación</td>
+                        <td class="si">Sistemas Informáticos</td>
+                        <td class="ed">Entornos de Desarrollo</td>
+                        <td class="si" rowspan="2">Sistemas Informáticos</td>
+                        <td class="ed" rowspan="2">Entornos de Desarrollo</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9:15-10:15</th>
+                        <td class="bd" rowspan="2">Base de Datos</td>
+                        <td class="prog" rowspan="2">Programación</td>
+                        <td class="prog" rowspan="2">Programación</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10:15-11:15</th>
+                        <td class="prog">Programación</td>
+                        <td class="dig">Digitalización</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11:15-11:45</th>
+                        <td class="descanso" colspan="5">DESCANSO</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11:45-12:45</th>
+                        <td class="lm">Lenguajes de Marcas</td>
+                        <td class="ipei">IPEI</td>
+                        <td class="sost">Sostenibilidad</td>
+                        <td class="bd" rowspan="2">Base de Datos</td>
+                        <td class="ipei">IPEI</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12:45-13:45</th>
+                        <td class="si" rowspan="2">Sistemas Informáticos</td>
+                        <td class="bd" rowspan="2">Base de Datos</td>
+                        <td class="lm" rowspan="2">Lenguajes de Marcas</td>
+                        <td class="prog" rowspan="2">Programación</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13:45-14:40</th>
+                        <td class="ipei">IPEI</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">14:40</th>
+                        <td class="descanso" colspan="5">SALIDA</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
     </main>
     <footer class="barra">© 2026</footer>
 </body>
